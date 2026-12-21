@@ -9,6 +9,9 @@ This repository contains a Jupyter notebook to compute the DAU of [Among Us][wik
 Run [`AmongUs_DAU.ipynb`][notebook].
 [![Open In Colab][colab-badge]][notebook]
 
+To run it locally, install the dependencies with `pip install -r requirements.txt`, then open `AmongUs_DAU.ipynb` in your Jupyter environment of choice.
+The notebook reads the committed `data/chart.csv`, so no manual download is needed.
+
 ## References
 
 -   [a tweet][twitter] by Victoria Tran, with the actual DAU
